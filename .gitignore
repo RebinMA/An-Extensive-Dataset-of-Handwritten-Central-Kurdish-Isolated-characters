@@ -1,0 +1,5 @@
+.DS_Store
+
+# The images live on Mendeley Data / Kaggle, not in git
+KHCR/
+*.zip

@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the Data in Brief article below."
+type: dataset
+title: "An Extensive Dataset of Handwritten Central Kurdish Isolated Characters"
+authors:
+  - family-names: Ahmed
+    given-names: Rebin M.
+    email: rebin.mahmed@gmail.com
+  - family-names: Rashid
+    given-names: Tarik A.
+  - family-names: Fattah
+    given-names: Polla
+doi: 10.17632/f8z9jts5nb
+url: "https://doi.org/10.17632/f8z9jts5nb"
+repository: "https://github.com/RebinMA/An-Extensive-Dataset-of-Handwritten-Central-Kurdish-Isolated-characters"
+license: CC-BY-4.0
+keywords:
+  - Kurdish
+  - Sorani
+  - handwriting recognition
+  - OCR
+  - dataset
+  - computer vision
+preferred-citation:
+  type: article
+  title: "An extensive dataset of handwritten central Kurdish isolated characters"
+  authors:
+    - family-names: Ahmed
+      given-names: Rebin M.
+    - family-names: Rashid
+      given-names: Tarik A.
+    - family-names: Fatah
+      given-names: Polla
+    - family-names: Alsadoon
+      given-names: Abeer
+    - family-names: Mirjalili
+      given-names: Seyedali
+  journal: "Data in Brief"
+  year: 2021
+  start: 107479
+  doi: 10.1016/j.dib.2021.107479
